@@ -12,11 +12,9 @@ function App() {
     const alreadyAdded = selectedCourses.some((item) => item.id === course.id);
     if (alreadyAdded) return;
 
-    // make a NEW array with the old courses plus the new one
+   
     setSelectedCourses([...selectedCourses, course]);
   }
-
-  // Removes a course by keeping every course except the one with this id
   function handleRemoveCourse(courseId) {
     setSelectedCourses(selectedCourses.filter((item) => item.id !== courseId));
   }
