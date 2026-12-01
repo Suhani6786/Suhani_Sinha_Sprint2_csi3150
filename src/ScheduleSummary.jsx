@@ -1,5 +1,4 @@
 function ScheduleSummary({ selectedCourses, onRemoveCourse }) {
-  // .reduce() adds up the credits of every selected course
   const totalCredits = selectedCourses.reduce(
     (sum, course) => sum + course.credits,
     0,
